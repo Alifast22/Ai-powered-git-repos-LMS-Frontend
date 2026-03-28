@@ -1,0 +1,7 @@
+{
+  "name": "RepoLMS - AI Developer Onboarding",
+  "description": "A multi-tenant SaaS platform for software houses to generate documentation and quizzes from GitHub repositories using AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
